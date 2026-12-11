@@ -1,0 +1,11 @@
+{
+  "name": "RF_hog+lbp",
+  "family": "classical",
+  "classifier": "RF",
+  "features": "hog+lbp",
+  "best_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 1
+  },
+  "n_features": 1924
+}

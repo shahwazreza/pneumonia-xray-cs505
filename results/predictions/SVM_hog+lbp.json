@@ -1,0 +1,10 @@
+{
+  "name": "SVM_hog+lbp",
+  "family": "classical",
+  "classifier": "SVM",
+  "features": "hog+lbp",
+  "best_params": {
+    "clf__C": 10.0
+  },
+  "n_features": 1924
+}

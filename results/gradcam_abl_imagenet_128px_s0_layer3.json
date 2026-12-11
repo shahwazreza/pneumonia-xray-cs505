@@ -1,0 +1,35 @@
+{
+  "run": "abl_imagenet_128px_s0",
+  "layer": "layer3",
+  "map_size": 8,
+  "threshold": 0.73164963722229,
+  "central_area_fraction": 0.494384765625,
+  "n_empty_maps": 0,
+  "central_saliency_share_mean": 0.6128266453742981,
+  "central_saliency_share_by_outcome": {
+    "TP": {
+      "n": 387,
+      "n_empty": 0,
+      "mean": 0.6067667603492737,
+      "sd": 0.1855849325656891
+    },
+    "TN": {
+      "n": 215,
+      "n_empty": 0,
+      "mean": 0.6183748245239258,
+      "sd": 0.14082644879817963
+    },
+    "FP": {
+      "n": 19,
+      "n_empty": 0,
+      "mean": 0.7074550986289978,
+      "sd": 0.20133750140666962
+    },
+    "FN": {
+      "n": 3,
+      "n_empty": 0,
+      "mean": 0.39761558175086975,
+      "sd": 0.07676451653242111
+    }
+  }
+}

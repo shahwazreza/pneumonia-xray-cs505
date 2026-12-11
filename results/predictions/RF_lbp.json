@@ -1,0 +1,11 @@
+{
+  "name": "RF_lbp",
+  "family": "classical",
+  "classifier": "RF",
+  "features": "lbp",
+  "best_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 1
+  },
+  "n_features": 160
+}

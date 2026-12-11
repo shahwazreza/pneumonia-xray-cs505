@@ -1,0 +1,18 @@
+{
+  "name": "resnet18_scratch_s0",
+  "family": "deep",
+  "config": "resnet18_scratch",
+  "seed": 0,
+  "best_epoch": 8,
+  "train_minutes": 10.601160470644633,
+  "n_params": 11177025,
+  "epochs": 15,
+  "batch": 64,
+  "weight_decay": 0.0001,
+  "aug": true,
+  "weighted": true,
+  "arch": "resnet18",
+  "pretrained": false,
+  "size": 64,
+  "lr": 0.001
+}

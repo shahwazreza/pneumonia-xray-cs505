@@ -1,0 +1,11 @@
+{
+  "name": "RF_pixels",
+  "family": "classical",
+  "classifier": "RF",
+  "features": "pixels",
+  "best_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 1
+  },
+  "n_features": 4096
+}

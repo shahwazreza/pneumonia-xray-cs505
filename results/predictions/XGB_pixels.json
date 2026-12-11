@@ -1,0 +1,10 @@
+{
+  "name": "XGB_pixels",
+  "family": "classical",
+  "classifier": "XGB",
+  "features": "pixels",
+  "best_params": {
+    "clf__max_depth": 6
+  },
+  "n_features": 4096
+}

@@ -1,0 +1,10 @@
+{
+  "name": "XGB_hog",
+  "family": "classical",
+  "classifier": "XGB",
+  "features": "hog",
+  "best_params": {
+    "clf__max_depth": 3
+  },
+  "n_features": 1764
+}

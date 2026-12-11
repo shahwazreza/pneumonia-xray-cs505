@@ -1,0 +1,18 @@
+{
+  "name": "abl_imagenet_noweight_s2",
+  "family": "deep",
+  "config": "abl_imagenet_noweight",
+  "seed": 2,
+  "best_epoch": 10,
+  "train_minutes": 10.556627957026164,
+  "n_params": 11177025,
+  "epochs": 15,
+  "batch": 64,
+  "weight_decay": 0.0001,
+  "aug": true,
+  "weighted": false,
+  "arch": "resnet18",
+  "pretrained": true,
+  "size": 64,
+  "lr": 0.0003
+}

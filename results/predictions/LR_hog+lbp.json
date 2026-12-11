@@ -1,0 +1,10 @@
+{
+  "name": "LR_hog+lbp",
+  "family": "classical",
+  "classifier": "LR",
+  "features": "hog+lbp",
+  "best_params": {
+    "clf__C": 0.01
+  },
+  "n_features": 1924
+}

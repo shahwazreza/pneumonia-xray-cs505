@@ -1,0 +1,18 @@
+{
+  "name": "resnet18_imagenet_s0",
+  "family": "deep",
+  "config": "resnet18_imagenet",
+  "seed": 0,
+  "best_epoch": 6,
+  "train_minutes": 10.875053652127583,
+  "n_params": 11177025,
+  "epochs": 15,
+  "batch": 64,
+  "weight_decay": 0.0001,
+  "aug": true,
+  "weighted": true,
+  "arch": "resnet18",
+  "pretrained": true,
+  "size": 64,
+  "lr": 0.0003
+}

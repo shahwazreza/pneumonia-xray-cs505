@@ -1,0 +1,35 @@
+{
+  "run": "resnet18_imagenet_s0",
+  "layer": "layer3",
+  "map_size": 4,
+  "threshold": 0.2636089622974396,
+  "central_area_fraction": 0.47265625,
+  "n_empty_maps": 17,
+  "central_saliency_share_mean": 0.5213092565536499,
+  "central_saliency_share_by_outcome": {
+    "TP": {
+      "n": 389,
+      "n_empty": 14,
+      "mean": 0.4850492775440216,
+      "sd": 0.18124714493751526
+    },
+    "TN": {
+      "n": 176,
+      "n_empty": 0,
+      "mean": 0.5907293558120728,
+      "sd": 0.07348822802305222
+    },
+    "FP": {
+      "n": 58,
+      "n_empty": 3,
+      "mean": 0.5462079644203186,
+      "sd": 0.23230455815792084
+    },
+    "FN": {
+      "n": 1,
+      "n_empty": 0,
+      "mean": 0.5314515829086304,
+      "sd": 0.0
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SVM_pixels",
+  "family": "classical",
+  "classifier": "SVM",
+  "features": "pixels",
+  "best_params": {
+    "clf__C": 10.0
+  },
+  "n_features": 4096
+}

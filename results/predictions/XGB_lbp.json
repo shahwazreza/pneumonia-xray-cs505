@@ -1,0 +1,10 @@
+{
+  "name": "XGB_lbp",
+  "family": "classical",
+  "classifier": "XGB",
+  "features": "lbp",
+  "best_params": {
+    "clf__max_depth": 6
+  },
+  "n_features": 160
+}

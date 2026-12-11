@@ -1,0 +1,10 @@
+{
+  "name": "SVM_lbp",
+  "family": "classical",
+  "classifier": "SVM",
+  "features": "lbp",
+  "best_params": {
+    "clf__C": 1.0
+  },
+  "n_features": 160
+}

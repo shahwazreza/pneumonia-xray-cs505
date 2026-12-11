@@ -1,0 +1,10 @@
+{
+  "name": "LR_lbp",
+  "family": "classical",
+  "classifier": "LR",
+  "features": "lbp",
+  "best_params": {
+    "clf__C": 0.01
+  },
+  "n_features": 160
+}

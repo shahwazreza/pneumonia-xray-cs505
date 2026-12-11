@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+results/checkpoints/
+results/features/
+logs/

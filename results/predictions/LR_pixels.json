@@ -1,0 +1,10 @@
+{
+  "name": "LR_pixels",
+  "family": "classical",
+  "classifier": "LR",
+  "features": "pixels",
+  "best_params": {
+    "clf__C": 0.01
+  },
+  "n_features": 4096
+}
